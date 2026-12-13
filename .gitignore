@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Generated GitHub modernization files
+.github/modernize/.runtime/
+
+# Testing cache
+.pytest_cache/
+
+# Log files
+*.log

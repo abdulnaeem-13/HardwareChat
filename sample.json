@@ -1,0 +1,9 @@
+{
+  "ram": "MemTotal: 16148000 kB\nMemAvailable: 8200000 kB",
+  "cpu": "Model name: AMD Ryzen 5 5600U\nArchitecture: x86_64\nCPU(s): 12\nCore(s) per socket: 6",
+  "storage": "{\"blockdevices\":[{\"name\":\"nvme0n1\",\"type\":\"disk\",\"size\":512000000000,\"model\":\"Example SSD\",\"tran\":\"nvme\",\"rota\":false}]}",
+  "gpu": "03:00.0 VGA compatible controller: AMD Radeon Graphics",
+  "vendor": "Example",
+  "product": "Notebook 14",
+  "slots": "Handle 0x01, DMI type 16\nPhysical Memory Array\n Use: System Memory\n Maximum Capacity: 64 GB\n Number Of Devices: 2\nHandle 0x02, DMI type 17\nMemory Device\n Size: 16384 MB\nHandle 0x03, DMI type 17\nMemory Device\n Size: No Module Installed"
+}
